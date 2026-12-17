@@ -1,0 +1,1 @@
+var e=function(e,t=0){let n=String(e||``);return/android/i.test(n)?`android`:/iphone|ipad|ipod/i.test(n)||/macintosh/i.test(n)&&t>1?`ios`:null}(navigator.userAgent,navigator.maxTouchPoints);if(e){let t=document.querySelector(`[data-store="${e}"]`);if(t){t.setAttribute(`data-yours`,`true`);let e=t.querySelector(`[data-yours-label]`);e&&e.removeAttribute(`hidden`)}}
